@@ -10,7 +10,7 @@
 
 /**
   * @class Peripherique
-  * @brief Classe abstraite commune aux capteurs et actionneurs
+  * @brief Classe commune aux capteurs et actionneurs
 */
 class Peripherique
 {

@@ -1,7 +1,7 @@
 /*********************************************************************
  * @file  Actionneur.cpp
  * @author ELOI Hugo & CHABA Abdelhak
- * @brief Classe abstraite des actionneurs
+ * @brief Classe des actionneurs
  *********************************************************************/
 #include "Actionneur.h"
 

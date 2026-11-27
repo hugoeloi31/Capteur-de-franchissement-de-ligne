@@ -1,13 +1,13 @@
 /*********************************************************************
  * @file  Apllication.h
  * @author ELOI Hugo & CHABA Abdelhak
- * @brief Fichier header de l'application Capteur de franchissement de ligne
+ * @brief Fichier header appli
  *********************************************************************/
 #ifndef APPLICATION_H_
 #define APPLICATION_H_
 
-#include <IRremoteESP8266.h>
-#include <IRsend.h>
+#include "BarriereIR.h"
+#include "Buzzer.h"
 
 /**
   * @class Application
@@ -25,11 +25,6 @@ class Application
      * @fn Application();
      * @brief Destructeur
     */    
-    ~Application();    
-    /**
-     * @fn void init(void)
-     * @brief Fonction d'initialisation de l'application
-    */
     void init(void);
     /**
      * @fn void run(void)
@@ -38,10 +33,7 @@ class Application
     void run(void);
 
   private :
-    IRsend emetteurIR;
-    bool obstacle;
-    int nbSansSignal;
-    bool buzzerActif;
-    unsigned long debutBuzzer;
+    BarriereIR barriere;
+    Buzzer buzzer;
 };
 #endif

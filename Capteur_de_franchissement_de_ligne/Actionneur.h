@@ -1,7 +1,7 @@
 /*********************************************************************
  * @file  Actionneur.h
  * @author ELOI Hugo & CHABA Abdelhak
- * @brief Classe abstraite des actionneurs
+ * @brief Classe des actionneurs
  *********************************************************************/
 #ifndef ACTIONNEUR_H_
 #define ACTIONNEUR_H_
@@ -10,7 +10,7 @@
 
 /**
   * @class Actionneur
-  * @brief Peripherique active pendant une duree donnee (ms)
+  * @brief Peripherique actif pendant une duree donnee
 */
 class Actionneur : public Peripherique
 {

@@ -1,7 +1,7 @@
 /*********************************************************************
  * @file  Capteur.h
  * @author ELOI Hugo & CHABA Abdelhak
- * @brief Classe abstraite des capteurs
+ * @brief Classe des capteurs
  *********************************************************************/
 #ifndef CAPTEUR_H_
 #define CAPTEUR_H_
