@@ -6,6 +6,7 @@
 #ifndef APPLICATION_H_
 #define APPLICATION_H_
 
+#include <vector>
 #include "BarriereIR.h"
 #include "Buzzer.h"
 
@@ -35,5 +36,6 @@ class Application
   private :
     BarriereIR barriere;
     Buzzer buzzer;
+    std::vector<Actionneur*> actionneurs;
 };
 #endif

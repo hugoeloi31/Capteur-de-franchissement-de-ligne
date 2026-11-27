@@ -24,6 +24,7 @@ Application::Application()
   : barriere("Barriere IR", PIN_IR_TX, PIN_IR_RX, NB_SANS_SIGNAL_MAX),
     buzzer("Buzzer", PIN_BUZZER, VOLUME_BUZZER, DUREE_BUZZER_MS)
 {
+  actionneurs.push_back(&buzzer);
 }
 
 void Application::init(void)
@@ -31,8 +32,12 @@ void Application::init(void)
   Serial.begin(115200);
 
   barriere.init();
-  buzzer.init();
-  Serial.println("\nBarriere IR prete");
+  for (Actionneur* actionneur : actionneurs)
+    actionneur->init();
+
+  Serial.println();
+  Serial << barriere;
+  Serial.println(" prete");
 }
 
 
@@ -43,8 +48,10 @@ void Application::run(void)
   if (barriere.aChange()) {
     Serial.println(barriere.estActif() ? "BUUUUUUUUUUT !" : "Connexion retablie.");
     if (barriere.estActif())
-      buzzer.activer();
+      for (Actionneur* actionneur : actionneurs)
+        actionneur->activer();
   }
 
-  buzzer.mettreAJour();
+  for (Actionneur* actionneur : actionneurs)
+    actionneur->mettreAJour();
 }

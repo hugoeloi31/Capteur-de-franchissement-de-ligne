@@ -18,3 +18,9 @@ uint8_t Peripherique::getBroche(void) const
 {
   return broche;
 }
+
+Print& operator<<(Print& sortie, const Peripherique& peripherique)
+{
+  sortie.print(peripherique.getNom());
+  return sortie;
+}

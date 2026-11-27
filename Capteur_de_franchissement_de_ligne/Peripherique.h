@@ -27,4 +27,6 @@ class Peripherique
     uint8_t broche;
 };
 
+Print& operator<<(Print& sortie, const Peripherique& peripherique);
+
 #endif
